@@ -4,6 +4,10 @@
 
 To use 
 
+## Requirements
+
+## Main window
+
 ### "k-values to explore..." section.
 
 This section of the window determin
@@ -24,19 +28,23 @@ This section of the window determin
 
 In this section you can select the type of search you want to conduct. The available options encompass a wide range of search intensity, but are in now way THE ideal search parameters for every (or any) data set. They are a compromise of speed and overall reliability and as such their results should be carefully interpreted with ample context.
 
-- **Soft traditional**:
+All the search options end with a call to `bb = tbr`, which mean that the TBR algorithm is applied to the trees resulting from the search in order to find any nearby equally-parsimonious trees.
 
-- **Normal traditional**:
+- **Soft traditional**: . It is equivalent to the command `mult = repl 50 tbr hold 3; bb = tbr;`.
 
-- **Normal tradition + ratchet**:
+- **Normal traditional**: . It is equivalent to the command `mult = repl 100 tbr hold 3; bb = tbr;`.
 
-- **Default new techs, 3 hits**:
+- **Normal tradition + ratchet**: . It is equivalent to the command `mult = repl 100 tbr hold 3; rat = iter 50 nums 2; bb = tbr;`.
 
-- **Default new techs + drift, 5 hits**:
+- **Default new techs, 3 hits**: . It is equivalent to the command `xmult = hits 3; bb = tbr;`.
 
-- **Default new techs + more drift, 10 hits**:
+- **Default new techs + drift, 5 hits**: . It is equivalent to the command `xmult = hits 5 drift 10 hold 2; bb = tbr;`.
 
-References:
+- **Default new techs + more drift, 10 hits**: . It is equivalent to the command `xmult = hits 10 drift 20 hold 2; bb = tbr;`.
+
+## Outputs
+
+## References
 
 - Goloboff, P. A. (1993). Estimating character weights during tree search. Cladistics, 9(1), 83-91.
 - 
