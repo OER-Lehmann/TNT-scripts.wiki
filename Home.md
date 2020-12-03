@@ -6,7 +6,7 @@ Here I'll explain the use of the TNT scripts that are in this repository. The co
 
 ### Scripts.
 
-[**ttuiw**](https://github.com/OER-Lehmann/TNT-scripts/wiki/ttuiw)
+[**ttuiw.run**](https://github.com/OER-Lehmann/TNT-scripts/wiki/ttuiw)
 
 ### References.
 
