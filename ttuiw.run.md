@@ -16,7 +16,25 @@ This section of the window determin
 
 ### "Things to do..." section.
 
+- **Robinson-Foulds dist.**:
 
+- **Equal trees**:
+
+### "Select search..." section:
+
+In this section you can select the type of search you want to conduct. The available options encompass a wide range of search intensity, but are in now way THE ideal search parameters for every (or any) data set. They are a compromise of speed and overall reliability and as such their results should be carefully interpreted with ample context.
+
+- **Soft traditional**:
+
+- **Normal traditional**:
+
+- **Normal tradition + ratchet**:
+
+- **Default new techs, 3 hits**:
+
+- **Default new techs + drift, 5 hits**:
+
+- **Default new techs + more drift, 10 hits**:
 
 References:
 
