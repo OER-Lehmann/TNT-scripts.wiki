@@ -10,4 +10,4 @@ Here I'll explain the use of the TNT scripts that are in this repository. The co
 
 ### References.
 
-- Goloboff, P. A. & Catalano, S. 2016. TNT, version 1.5, with a full implementation of phylogenentic morphometrics. _Cladistic_s. DOI: 10.1111/cla.12160.
+- Goloboff, P. A. & Catalano, S. 2016. TNT, version 1.5, with a full implementation of phylogenentic morphometrics. _Cladistic_. DOI: 10.1111/cla.12160.
