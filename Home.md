@@ -1,8 +1,8 @@
 # Welcome to the TNT-scripts wiki!
 
-TNT () is a powerful software for parsimony-based phylogenetic analyses.
+TNT (Goloboff _et al._, 2016) is a powerful software for parsimony-based phylogenetic analyses.
 
-Here I'll explain the use of the TNT scripts that are in this repository. The code in this repository is done with care and the best intentions, but I give no warranty about the accuracy of their results nor claim that they are bug-free. Any comments or suggestions are well received.
+In this wiki I'll explain the use of the TNT scripts that are in the repository. The code in this repository is done with care, but I give no warranty about the accuracy of their results nor claim that they are bug-free. Any comments or suggestions are well received.
 
 ### Scripts.
 
