@@ -1,12 +1,16 @@
 # ttuiw.run
 
-**ttuiw** is a script for TNT () that provides tools for exploring the effect of different concavity constants (k; Goloboff, 2003) on the phylogenetic analysis. It is intended to be used in Windows OS, by accessing the GUI of TNT. Trying to use this script in the console TNT will result in an error. It provides a relatively friendly user interface to conduct the analyses.
+## Tree T Under Implied Weights.
 
-To use 
+**ttuiw** is a script for TNT () that provides tools for exploring the effect of different concavity constants (k; Goloboff, 2003) on the phylogenetic analysis. It is intended to be used in Windows OS, by accessing the GUI of TNT. Trying to use this script in the TNT console will result in an error. It provides a relatively friendly user interface to conduct the analyses.
 
 ## Requirements
 
+To correctly run `ttuiw.run`
+
 ## Main window
+
+The window created by ttuiw.run has three sections.
 
 ### "k-values to explore..." section.
 
