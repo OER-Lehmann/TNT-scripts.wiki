@@ -1,26 +1,32 @@
 # ttuiw.run
 
-## Tree T Under Implied Weights.
+## Tree Traversing Under Implied Weights.
 
-**ttuiw** is a script for TNT () that provides tools for exploring the effect of different concavity constants (k; Goloboff, 2003) on the phylogenetic analysis. It is intended to be used in Windows OS, by accessing the GUI of TNT. Trying to use this script in the TNT console will result in an error. It provides a relatively friendly user interface to conduct the analyses.
+**ttuiw** is a script for TNT (Goloboff _et al._, 2016) that provides tools for exploring the effect of different concavity constants (k; Goloboff, 2003) on the phylogenetic analysis. It is intended to be used in Windows OS, by accessing the GUI of TNT. Trying to use this script in the TNT console will result in an error. It provides a relatively friendly user interface to conduct the analyses.
 
 ## Requirements
 
-To correctly run `ttuiw.run`
+To correctly run `ttuiw.run` you must first have a loaded matrix in TNT and have enabled the use of macros (this can be done using the `macro=;` command). It is also advisable to have a large tree buffer (`hold;` command).
 
 ## Main window
 
-The window created by ttuiw.run has three sections.
+The window created by ttuiw.run has three sections that allow the customization of the analysis and the outputs.
 
 ### "k-values to explore..." section.
 
-This section of the window determin
+This section of the window determines the sequence of k-values to test. The sequence must consist of integers and be increasing.
 
-- **From**: this field detemines the initial value of the sequence of k-values to test. The value 0 indicates that the 
+- **From**: this field determines the initial value of the sequence of k-values to test. A value of 0 indicates that the initial iteration of the analysis will be made with equal weights.
 
-- **By**:
+- **By**: this field determines the increment for each step of the sequence. Must be a positive integer.
 
-- **To**:
+- **To**: this field determines the final value of the sequence. Must be a positive integer. If this number is not exactly reachable by adding the increment to the initial value the sequence will end in the highest number reachable by adding the increment to the initial value that is smaller than the value specified in **To**.
+
+Examples:
+
+From 0, By 2, To 4 produces the following sequences of k-values: equal-weights, 2, and 4.
+From 0, By 3, To 10 produces the following sequences of k-values: equal-weights, 3, 6, and 9.
+From 3, By 5, To 20 produces the following sequences of k-values: 3, 8, 13, and 18.
 
 ### "Things to do..." section.
 
@@ -50,5 +56,5 @@ All the search options end with a call to `bb = tbr`, which mean that the TBR al
 
 ## References
 
-- Goloboff, P. A. (1993). Estimating character weights during tree search. Cladistics, 9(1), 83-91.
-- 
+- Goloboff, P. A. (1993). Estimating character weights during tree search. _Cladistics_, 9(1), 83-91.
+- Goloboff, P. A. & Catalano, S. (2016). TNT, version 1.5, with a full implementation of phylogenentic morphometrics. _Cladistic_. DOI: 10.1111/cla.12160.
